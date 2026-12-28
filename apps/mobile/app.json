@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Exfil Atlas",
+    "slug": "exfil-atlas",
+    "scheme": "exfilatlas",
+    "version": "0.1.0",
+    "platforms": ["android"],
+    "android": {
+      "package": "community.exfilatlas.mobile",
+      "allowBackup": false
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-sqlite", { "enableFTS": true }],
+      "expo-localization",
+      "expo-font"
+    ]
+  }
+}

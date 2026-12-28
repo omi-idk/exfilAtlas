@@ -1,0 +1,57 @@
+{
+  "name": "exfil-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "test": "jest --runInBand",
+    "lint": "eslint app src",
+    "typecheck": "tsc --noEmit",
+    "test:offline": "node tests/offline.mjs",
+    "test:live": "LIVE_ATLAS=1 node tests/offline.mjs",
+    "bundle": "expo export -p android"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "0.4.3",
+    "@expo-google-fonts/jetbrains-mono": "0.4.1",
+    "@tanstack/react-query": "5.108.9",
+    "expo": "~58.1.5",
+    "expo-constants": "~58.0.16",
+    "expo-dev-client": "~58.0.23",
+    "expo-font": "~58.0.12",
+    "expo-linking": "~58.0.18",
+    "expo-localization": "~58.0.5",
+    "expo-router": "~58.1.2",
+    "expo-sqlite": "~58.0.20",
+    "i18next": "27.2.16",
+    "lucide-react-native": "1.96.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "14.1.1",
+    "@types/jest": "30.0.0",
+    "@types/react": "~19.3.0",
+    "eslint": "^9",
+    "eslint-config-expo": "~58.0.4",
+    "jest": "30.5.2",
+    "jest-expo": "~58.0.18",
+    "prettier": "^3",
+    "react-dom": "19.3.0",
+    "react-server-dom-webpack": "19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "moduleNameMapper": {
+      "^lucide-react-native/icons/(.*)$": "<rootDir>/node_modules/lucide-react-native/dist/cjs/icons/$1.js"
+    }
+  }
+}
